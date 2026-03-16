@@ -1,0 +1,148 @@
+\documentclass{article}
+\usepackage{subcaption}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{setspace} % Double Space 
+\usepackage{ragged2e} % justify text
+\usepackage{enumitem} % enumeration within subsection
+\usepackage{url} % inserting links and urls
+\usepackage{amsmath} % Math symbols
+\usepackage{amssymb} % More math symbols
+
+\usepackage[spanish]{babel} % MOVE THIS BEFORE TIKZ!
+
+\usepackage{tikz} % For drawing diagrams
+\usetikzlibrary{babel} % ADD THIS LINE - fixes babel+tikz conflicts
+\usepackage{tikz-3dplot} % For 3D diagrams
+
+\usepackage{listings}
+\usepackage{xcolor}
+\lstset{
+  basicstyle=\ttfamily\small,
+  numbers=left,
+  numberstyle=\tiny,
+  stepnumber=1,
+  numbersep=5pt,
+  backgroundcolor=\color{gray!5},
+  frame=single,
+  breaklines=true,
+  captionpos=b,
+  keywordstyle=\color{blue},
+  commentstyle=\color{gray},
+  stringstyle=\color{teal}
+}
+
+\usepackage{pdflscape} % Horizontal page orientation
+\usepackage{booktabs}  % For \toprule, \midrule and \bottomrule
+\usepackage{float} 
+
+\usepackage[letterpaper, left=2cm, right=2cm, top=3cm, bottom=3cm]{geometry}
+
+\setlength{\parskip}{1em} % we increase paragraph spacing
+
+\title{Tesis}
+\author{GUSTAVO ANDRES GONZALEZ PINEDA}
+\date{February 2025}
+
+\begin{document}
+
+\begin{center}
+\begin{doublespace}
+    \thispagestyle{empty}  % no numbering for the cover
+    \Large{UNIVERSIDAD DEL VALLE DE GUATEMALA}\\
+    Facultad de Ciencias y Humanidades \\    
+
+    % Image placement
+    \vspace{15mm} 
+    \includegraphics[width=0.2\textwidth]{images/Uvg_logo.jpg}
+
+    \vspace{15mm} 
+    {\Large Un aparato didáctico para determinar la densidad de los líquidos basado en el principio de Arquímedes.}
+
+    \vspace{10mm} 
+
+    {\Large Guatemala,  2025}
+    
+\end{doublespace}
+\end{center}
+
+\newpage % page left purposely on blank
+
+\thispagestyle{empty} % Remove headers and footers (optional)
+\mbox{} % Ensure the page is not optimized away
+\newpage % Move to the next page
+
+
+\begin{center}
+\begin{doublespace}
+    \thispagestyle{empty}  % no numbering for the cover
+    \Large{UNIVERSIDAD DEL VALLE DE GUATEMALA}\\
+    Facultad de Ciencias y Humanidades \\    
+
+    % Image placement
+    \vspace{15mm} 
+    \includegraphics[width=0.2\textwidth]{images/Uvg_logo.jpg}
+
+    \vspace{15mm} 
+    {\Large Un aparato didáctico para determinar la densidad de los líquidos basado en el principio de Arquímedes.}
+
+    \vspace{10mm} 
+
+    {\Large Guatemala,  2026}
+    
+\end{doublespace}
+\end{center}
+% end of cover section
+
+% begin table of contents
+\newpage
+\tableofcontents
+\newpage
+% end table of contents
+
+\pagenumbering{roman}
+
+\setcounter{page}{1} % Start page numbering from page 1
+
+\section{Lista de cuadros y figuras}
+\listoffigures  % <-- This creates the list of figures
+\newpage
+
+
+\section{Explicación de metodología}
+\subsection{Materiales}
+\begin{itemize}
+    \item Caja o contenedor de plástico
+    \item 4 fichas
+    \item Jeringa
+    \item Regla
+    \item Sharpie
+\end{itemize}
+
+\subsection{Metodología}
+\begin{enumerate}
+    \item Se preparó el dispositivo experimental utilizando una caja acrílica con marcas de altura en sus paredes. Dentro de la caja se colocaron monedas para darle mayor estabilidad cuando flotara en el líquido.  
+    \item Se midió la masa total del sistema (caja acrílica y monedas) utilizando una balanza y se registró este valor. 
+    \item Se colocó cuidadosamente la caja acrílica sobre la superficie del líquido cuya densidad se deseaba determinar, permitiendo que flotara libremente. 
+    \item Se agregó agua dentro de la caja acrílica utilizando una jeringa para aumentar gradualmente el peso del sistema. Esto provocó que la caja se hundiera poco a poco en el líquido.  
+    \item Después de cada adición de agua, se midió la profundidad sumergida de la caja utilizando las marcas presentes en sus paredes. 
+    \item Con la profundidad medida y el área de la base de la caja se calculó el volumen sumergido del sistema. 
+    \item Se registraron los valores de volumen sumergido y del peso total del sistema (caja, monedas y agua añadida) para cada medición. 
+    \item Finalmente, los datos obtenidos se analizaron graficando la fuerza de flotación dividida entre la gravedad en función del volumen sumergido. A partir de la pendiente de la gráfica se determinó la densidad del líquido. 
+\end{enumerate}
+
+% \include{sections/resumen_abstract}
+% \include{sections/introduccion}
+% \include{sections/objetivos}
+% \include{sections/marco_teorico}
+% \include{sections/metodologia}
+% \include{sections/resultados1}
+% \include{sections/resultados2}
+% \include{sections/resultados3}
+% \include{sections/resultados4}
+% \include{sections/resultados5_alt}
+% \include{sections/conclusiones}
+% \include{sections/recomendaciones}
+% \include{sections/bibliografia}
+% \include{sections/anexos}
+
+\end{document}
